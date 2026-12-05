@@ -1,6 +1,6 @@
 {
-  "generated_bst": "2026-12-04 20:59 BST",
-  "current_rate_p": 58.34,
+  "generated_bst": "2026-12-05 03:17 BST",
+  "current_rate_p": 32.12,
   "ev": {},
   "washer": {
     "start": "03:30",
@@ -15,9 +15,9 @@
     "dur": "3.5h"
   },
   "weather": {
-    "temp_c": 10.3,
-    "hum_pct": 93,
-    "wind_mph": 3,
-    "wind_dir": "S"
+    "temp_c": 9.3,
+    "hum_pct": 94,
+    "wind_mph": 4,
+    "wind_dir": "SE"
   }
 }
