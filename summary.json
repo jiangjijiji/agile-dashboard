@@ -1,22 +1,22 @@
 {
-  "generated_bst": "2026-12-07 02:33 BST",
-  "current_rate_p": 28.96,
+  "generated_bst": "2026-12-07 15:23 BST",
+  "current_rate_p": 53.57,
   "ev": {},
   "washer": {
-    "start": "03:00",
-    "end": "06:30",
-    "avg_p": 29.4,
+    "start": "20:30",
+    "end": "00:00",
+    "avg_p": 39.6,
     "dur": "3.5h"
   },
   "dryer": {
-    "start": "03:00",
-    "end": "06:30",
-    "avg_p": 29.4,
+    "start": "20:30",
+    "end": "00:00",
+    "avg_p": 39.6,
     "dur": "3.5h"
   },
   "weather": {
-    "temp_c": 8.3,
-    "hum_pct": 83,
+    "temp_c": 7.8,
+    "hum_pct": 75,
     "wind_mph": 2,
     "wind_dir": "SE"
   }
